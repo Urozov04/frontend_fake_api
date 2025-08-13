@@ -102,8 +102,10 @@ const Home = () => {
               <img src={item.image} alt="" />
             </div>
             <h2>{item.name}</h2>
-            <button onClick={() => handleDelete(item.id)}>delete</button>
-            <button onClick={() => handleUpdate(item)}>update</button>
+            <div className="flex flex-col gap-3">
+              <button className="border bg-red-700" onClick={() => handleDelete(item.id)}>delete</button>
+              <button className="border bg-green-600" onClick={() => handleUpdate(item)}>update</button>
+            </div>
           </div>
         ))}
       </div>
